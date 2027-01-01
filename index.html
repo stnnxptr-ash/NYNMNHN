@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Jadwal Januari 2027 — Checklist, Streak &amp; Pengingat</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Top Bar -->
+    <div class="top-bar">
+      <div class="app-title">📅 Jadwal Jan 2027</div>
+      <div class="top-actions">
+        <button class="icon-btn" id="btnReminder" title="Aktifkan pengingat browser">
+          🔔 <span id="reminderLabel">Pengingat</span>
+        </button>
+        <button class="icon-btn" id="btnTheme" title="Ganti tema">🌙</button>
+      </div>
+    </div>
+
+    <!-- Streak Tracker Card -->
+    <div class="streak-card">
+      <div class="streak-stat current">
+        <div class="streak-val" id="streakCurrent">🔥 0</div>
+        <div class="streak-label">Streak Saat Ini</div>
+      </div>
+      <div class="streak-stat best">
+        <div class="streak-val" id="streakBest">🏆 0</div>
+        <div class="streak-label">Rekor Terbaik</div>
+      </div>
+      <div class="streak-stat total">
+        <div class="streak-val" id="streakDays">0/31</div>
+        <div class="streak-label">Hari Konsisten</div>
+      </div>
+      <div class="streak-hint" id="streakHint">
+        Selesaikan minimal <strong>70% checklist</strong> dalam sehari untuk menyalakan streak 🔥
+      </div>
+    </div>
+
+    <!-- Date Navigation -->
+    <div class="date-nav">
+      <div class="date-controls">
+        <button class="nav-arrow" id="btnPrev" aria-label="Hari sebelumnya">‹</button>
+        <div class="date-center">
+          <div class="date-title" id="dateTitle">Jumat, 1 Januari 2027</div>
+          <div class="date-sub" id="dateSub">Fase 1 • Hari Belajar</div>
+        </div>
+        <button class="nav-arrow" id="btnNext" aria-label="Hari berikutnya">›</button>
+      </div>
+      <div class="date-strip" id="dateStrip"></div>
+    </div>
+
+    <!-- Status & Live Progress -->
+    <div class="status-card">
+      <div class="status-top">
+        <span class="clock-pill" id="liveClock">00:00:00 WIB</span>
+        <span class="phase-badge badge-study" id="phaseBadge">FASE 1 • FOKUS UAS</span>
+      </div>
+      <div class="now-box">
+        <div class="now-label" id="nowLabel">Aktivitas Saat Ini</div>
+        <div class="now-task" id="nowTask">Memuat jadwal...</div>
+        <div class="now-next" id="nowNext"></div>
+      </div>
+      <div class="progress-row">
+        <span>Progres Checklist Hari Ini</span>
+        <span id="progressText">0 / 0 (0%)</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+    </div>
+
+    <!-- Daily Focus / Matkul / Special Banner -->
+    <div class="highlight-banner" id="highlightBanner"></div>
+
+    <!-- Quick Actions -->
+    <div class="action-bar">
+      <button class="action-btn" id="btnToday">📍 Ke Hari Ini</button>
+      <button class="action-btn" id="btnExportIcs">📆 Export .ics (Alarm HP)</button>
+      <button class="action-btn" id="btnResetDay">↺ Reset Centang</button>
+    </div>
+
+    <!-- Main Schedule Checklist -->
+    <div class="section-label">
+      <span>Jadwal Jam-an (Berbasis Waktu Solat)</span>
+      <span style="font-weight:500; text-transform:none;">Tap untuk centang</span>
+    </div>
+    <div class="task-list" id="taskList"></div>
+
+    <!-- Extra Custom Tasks for Selected Date -->
+    <div class="section-label">
+      <span>Catatan / To-Do Tambahan Hari Ini</span>
+    </div>
+    <div class="task-list" id="customTaskList"></div>
+    <div class="add-box">
+      <input type="text" class="add-input" id="customInput" placeholder="Tambah tugas ekstra hari ini..." />
+      <button class="add-btn" id="btnAddCustom">+ Tambah</button>
+    </div>
+
+    <div class="footer-note">
+      Jam bisa digeser 5–15 menit menyesuaikan azan harian • Batas tidur tetap maks <strong>23:00</strong>.<br />
+      Data checklist &amp; streak tersimpan otomatis di perangkat ini (localStorage).<br />
+      Tips: Pakai tombol <strong>Export .ics</strong> biar jadwal masuk kalender HP &amp; bunyi walau browser ditutup.
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
