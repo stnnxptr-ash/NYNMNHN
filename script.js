@@ -16,7 +16,7 @@ const TEMPLATE_FASE1_BELAJAR = [
   { start: "15:00", end: "15:45", solat: true, text: "Persiapan & Solat Asar." },
   { start: "15:45", end: "16:05", text: "Olahraga ringan 15–20 menit." },
   { start: "16:05", end: "16:25", text: "Stimuller Bahasa Inggris (20 menit)." },
-  { start: "16:25", end: "17:45", slot: "asar_konten", text: "Produksi & upload/schedule konten horor AI harian, lalu mandi sore." },
+  { start: "16:25", end: "17:45", slot: "asar_konten", text: "Produksi & upload/schedule konten harian, lalu mandi sore." },
   { start: "17:45", end: "18:30", solat: true, text: "Persiapan & Solat Magrib." },
   { start: "18:30", end: "19:00", text: "Baca ringan naskah storytelling (10–15 menit, jaga alur saja) + catat pengeluaran hari ini." },
   { start: "19:00", end: "20:00", solat: true, text: "Solat Isya & makan malam." },
@@ -30,7 +30,7 @@ const TEMPLATE_FASE1_UJIAN = [
   { start: "04:30", end: "06:30", solat: true, text: "Solat Subuh, stretching, minum air, mandi, sarapan, pakai dresscode UAS (jaket almamater, sepatu, pakaian sopan/berkerah), cek login Edlink." },
   { start: "06:30", end: "08:00", text: "Review kilat catatan penting (tidak belajar materi baru dari nol)." },
   { start: "08:00", end: "15:00", solat: true, slot: "uas", text: "Pelaksanaan UAS (sesuai jadwal kuliah/dosen, diselingi Solat Zuhur & makan siang)." },
-  { start: "15:00", end: "17:45", solat: true, text: "Solat Asar → Olahraga ringan pelepas stres (15–20 mnt) → Stimuller 20 mnt → Upload/schedule konten horor AI." },
+  { start: "15:00", end: "17:45", solat: true, text: "Solat Asar → Olahraga ringan pelepas stres (15–20 mnt) → Stimuller 20 mnt → Upload/schedule konten." },
   { start: "17:45", end: "19:00", solat: true, slot: "magrib", text: "Solat Magrib, istirahat, catat pengeluaran harian." },
   { start: "19:00", end: "21:30", solat: true, slot: "malam", text: "Solat Isya, makan malam → Belajar fokus matkul ujian besok (20:00–21:30)." },
   { start: "21:30", end: "23:00", text: "Baca buku 10–15 halaman, to-do list & jurnal → HP jauh 22:30 → Tidur maks 23:00." }
@@ -45,13 +45,13 @@ const TEMPLATE_FASE2_WEEKDAY = [
   { start: "09:30", end: "11:30", text: "Lanjut pengerjaan proyek / cek kualitas kerjaan sebelum submit." },
   { start: "11:30", end: "13:00", solat: true, text: "Solat Zuhur, makan siang bergizi, istirahat." },
   { start: "13:00", end: "13:15", slot: "nulis", text: "Latihan nulis (15 menit/hari) (mulai 18 Jan)." },
-  { start: "13:15", end: "15:00", text: "Blok Konten: Produksi & upload konten horor AI + konten affiliate harian (atau edit stok dari batching Sabtu)." },
+  { start: "13:15", end: "15:00", text: "Blok Konten: Produksi & upload konten dan promosi harian (atau edit stok dari batching Sabtu)." },
   { start: "15:00", end: "15:45", solat: true, text: "Persiapan & Solat Asar." },
   { start: "15:45", end: "16:05", text: "Olahraga 15–20 menit." },
   { start: "16:05", end: "16:25", text: "Stimuller Bahasa Inggris (20 menit)." },
   { start: "16:25", end: "17:45", text: "Latihan Serius Lomba Storytelling (deadline 16 Feb: intonasi, gestur, simulasi rekam bertahap), lalu mandi sore." },
   { start: "17:45", end: "18:30", solat: true, text: "Persiapan & Solat Magrib." },
-  { start: "18:30", end: "19:00", text: "Blok Keuangan & Riset Ringan: Catat pengeluaran harian (aturan tunggu 24 jam), rapikan link/etalase affiliate, simpan referensi konten/riset lomba." },
+  { start: "18:30", end: "19:00", text: "Blok Keuangan & Riset Ringan: Catat pengeluaran harian (aturan tunggu 24 jam), rapikan link/etalase promosi, simpan referensi konten/riset lomba." },
   { start: "19:00", end: "20:00", solat: true, text: "Solat Isya & makan malam." },
   { start: "20:00", end: "21:30", slot: "malam_f2", text: "Waktu fleksibel / selesaikan tugas tertunda / webinar atau networking (jika ada jadwal)." },
   { start: "21:30", end: "22:15", text: "Baca buku 10–15 halaman, tulis to-do list besok, dan jurnal harian." },
@@ -61,7 +61,7 @@ const TEMPLATE_FASE2_WEEKDAY = [
 
 const TEMPLATE_FASE2_SABTU = [
   { start: "04:30", end: "07:00", solat: true, text: "Solat Subuh, stretching, rapikan kamar/meja, sarapan." },
-  { start: "07:00", end: "11:30", text: "Batch Konten Mingguan (Sesi 1): Riset produk laris, isi bank ide 5 topik, tentukan 1 hook baru, produksi stok 5–7 video (horor AI & affiliate)." },
+  { start: "07:00", end: "11:30", text: "Batch Konten Mingguan (Sesi 1): Riset produk laris, isi bank ide 5 topik, tentukan 1 hook baru, produksi stok 5–7 video (konten & promosi)." },
   { start: "11:30", end: "13:00", solat: true, text: "Solat Zuhur, makan siang, istirahat." },
   { start: "13:00", end: "15:00", text: "Batch Konten Mingguan (Sesi 2): Editing & jadwalkan stok video untuk Senin–Jumat." },
   { start: "15:00", end: "16:30", solat: true, text: "Solat Asar → Olahraga 20 menit → Stimuller 20 menit." },
@@ -82,20 +82,20 @@ const TEMPLATE_FASE2_MINGGU = [
 
 const DAILY_SPECIFICS = {
   1: { summary: "Sesi 1–2: PBO 2 | Sesi 3: Statistika", slots: { sesi1: "Fokus: PBO 2", sesi2: "Fokus: PBO 2", sesi3: "Fokus: Statistika" } },
-  2: { summary: "Sesi 1–2: Pemrograman Web 1 | Sesi 3: Statistika | Asar: Stok 2–3 video horor AI", slots: { sesi1: "Fokus: Pemrograman Web 1", sesi2: "Fokus: Pemrograman Web 1", sesi3: "Fokus: Statistika", asar_konten: "Sekalian stok 2–3 video horor AI" } },
+  2: { summary: "Sesi 1–2: Pemrograman Web 1 | Sesi 3: Statistika | Asar: Stok 2–3 video konten", slots: { sesi1: "Fokus: Pemrograman Web 1", sesi2: "Fokus: Pemrograman Web 1", sesi3: "Fokus: Statistika", asar_konten: "Sekalian stok 2–3 video konten" } },
   3: { summary: "Sesi 1–2: RPL | Sesi 3: PKN", slots: { sesi1: "Fokus: RPL", sesi2: "Fokus: RPL", sesi3: "Fokus: PKN" } },
   4: { summary: "Sesi 1: PBO 2 | Sesi 2–3: Pemrograman Web 1 | Malam: Cicil Agama", slots: { sesi1: "Fokus: PBO 2", sesi2: "Fokus: Pemrograman Web 1", sesi3: "Fokus: Pemrograman Web 1", malam: "Cicil materi Agama" } },
   5: { summary: "H-1 UAS! Sesi 1–2: Pemantapan PBO 2 | Sesi 3: Review Statistika | Malam: Siapkan perlengkapan ujian besok", slots: { sesi1: "Pemantapan PBO 2", sesi2: "Pemantapan PBO 2", sesi3: "Review Statistika", malam: "Siapkan perlengkapan ujian besok (almamater, sepatu, Edlink)" } },
   6: { summary: "UAS PBO 2 | Malam: Fokus Statistika & Web 1", slots: { uas: "Hari ini: UAS PBO 2", malam: "Fokus belajar Statistika & Pemrograman Web 1" } },
   7: { summary: "UAS Statistika & Pemrograman Web 1 | Malam: Fokus PKN", slots: { uas: "Hari ini: UAS Statistika & Pemrograman Web 1", malam: "Fokus belajar PKN" } },
   8: { summary: "UAS PKN | Malam: Istirahat pasca-ujian minggu 1", slots: { uas: "Hari ini: UAS PKN", malam: "Istirahat pasca-ujian minggu 1" } },
-  9: { summary: "Sesi 1–2: Agama & RPL | Sesi 3: Batch ringan 3–4 video horor AI", slots: { sesi1: "Fokus: Agama & RPL", sesi2: "Fokus: Agama & RPL", sesi3: "Batch ringan 3–4 video horor AI" } },
+  9: { summary: "Sesi 1–2: Agama & RPL | Sesi 3: Batch ringan 3–4 video konten", slots: { sesi1: "Fokus: Agama & RPL", sesi2: "Fokus: Agama & RPL", sesi3: "Batch ringan 3–4 video konten" } },
   10: { summary: "Sesi 1–2: Pemantapan Agama | Sesi 3: Review RPL", slots: { sesi1: "Pemantapan Agama", sesi2: "Pemantapan Agama", sesi3: "Review RPL" } },
   11: { summary: "UAS Agama | Malam: Pemantapan final RPL", slots: { uas: "Hari ini: UAS Agama", malam: "Pemantapan final RPL" } },
   12: { summary: "UAS RPL (Hari Terakhir!) | Magrib: Sisihkan tabungan & cek dana darurat | Malam: Tulis to-do awal Fase 2", slots: { uas: "Hari ini: UAS RPL (Hari Terakhir UAS!)", magrib: "Sisihkan tabungan & cek dana darurat", malam: "Tulis to-do awal Fase 2 (Mode Mandala Chart)" } },
   28: { summary: "Mode Penuh Mandala Chart + Agenda Akhir Bulan: Update CV, LinkedIn, & portofolio (28–31 Jan)", slots: { malam_f2: "Cicil update CV, LinkedIn, & portofolio (28–31 Jan)" } },
   29: { summary: "Mode Penuh Mandala Chart + Agenda Akhir Bulan: Update CV, LinkedIn, & portofolio (28–31 Jan)", slots: { malam_f2: "Cicil update CV, LinkedIn, & portofolio (28–31 Jan)" } },
-  30: { summary: "Hari Batching & Detoks + Khusus 30 Jan (18:30–19:30): Rekap komisi affiliate & arus kas Januari + Update CV/LinkedIn", slots: { sabtu_malam: "Khusus 18:30–19:30: Rekap komisi affiliate & arus kas Januari" } },
+  30: { summary: "Hari Batching & Detoks + Khusus 30 Jan (18:30–19:30): Rekap hasil promosi & arus kas Januari + Update CV/LinkedIn", slots: { sabtu_malam: "Khusus 18:30–19:30: Rekap hasil promosi & arus kas Januari" } },
   31: { summary: "Hari Review & Reset + Update CV/LinkedIn/Portofolio + 20:00–21:30: Refleksi bulanan Januari & kunci target Februari", slots: { minggu_siang: "Khusus 28–31 Jan: Update CV, LinkedIn, & portofolio", minggu_malam: "Khusus 20:00–21:30: Refleksi diri bulanan Januari & kunci target Februari" } }
 };
 
@@ -161,10 +161,10 @@ function getDayInfo(day) {
   let bannerTitle = "", bannerText = "";
   if (phase === 1) {
     bannerTitle = EXAM_DAYS.includes(day) ? "🎯 Fokus Hari Ujian" : "📚 Fokus Belajar Hari Ini";
-    bannerText = spec.summary || "Fokus persiapan UAS. Habit berat (GitHub, affiliate harian, nulis 15 mnt) ditahan dulu.";
+    bannerText = spec.summary || "Fokus persiapan UAS. Habit berat (GitHub, promosi harian, nulis 15 mnt) ditahan dulu.";
   } else if (day >= 13 && day <= 17) {
     bannerTitle = "⚓ Transisi Fase 2 (13–17 Jan)";
-    bannerText = spec.summary || "Kunci 4 habit jangkar dulu: tidur maks 23:00, Stimuller 20 mnt, konten horor AI + affiliate, dan latihan storytelling.";
+    bannerText = spec.summary || "Kunci 4 habit jangkar dulu: tidur maks 23:00, Stimuller 20 mnt, konten + promosi, dan latihan storytelling.";
   } else {
     bannerTitle = "🚀 Mode Penuh Mandala Chart (18–31 Jan)";
     bannerText = spec.summary || "Semua habit aktif termasuk commit GitHub harian & latihan nulis 15 menit.";
