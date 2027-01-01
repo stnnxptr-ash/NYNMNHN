@@ -1,4 +1,7 @@
-# 📅 Jadwal Januari 2027 — Checklist, Streak & Pengingat
+
+Checklist, Streak & Pengingat
+
+biar new year new me nya ga halah nyocot
 
 Web sederhana berbasis HTML, CSS, dan JavaScript murni (*vanilla*) untuk memantau jadwal harian berbasis waktu solat sepanjang **Januari 2027**, lengkap dengan fitur checklist, streak harian, dan pengingat. Dirancang ringan dan responsif untuk dibuka di HP melalui **GitHub Pages**.
 
